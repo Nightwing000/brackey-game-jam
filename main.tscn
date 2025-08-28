@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://t4sbs1uej80r"]
+
+[ext_resource type="PackedScene" uid="uid://bb6yb6w6gmwxm" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://d3plqyv40mv3f" path="res://icon.svg" id="2_0xm2m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ig7tw"]
+size = Vector2(990, 226)
+
+[node name="brackeys" type="Node2D"]
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("1_ig7tw")]
+position = Vector2(374, 167)
+
+[node name="Ground" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground"]
+position = Vector2(583, 344)
+shape = SubResource("RectangleShape2D_ig7tw")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(582, 344.5)
+scale = Vector2(7.70313, 1.75781)
+texture = ExtResource("2_0xm2m")
